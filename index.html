@@ -1,95 +1,191 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>乒乓球比赛视频</title>
-  <style>
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    body {
-      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif;
-      background: #f5f6f8;
-      color: #222;
-      line-height: 1.6;
-    }
-    .wrap {
-      max-width: 900px;
-      margin: 0 auto;
-      padding: 20px 16px 40px;
-    }
-    h1 {
-      text-align: center;
-      font-size: 24px;
-      margin: 10px 0 24px;
-    }
-    .card {
-      background: #fff;
-      border-radius: 14px;
-      padding: 16px;
-      margin-bottom: 22px;
-      box-shadow: 0 2px 10px rgba(0,0,0,.06);
-    }
-    .card h2 {
-      font-size: 18px;
-      margin-bottom: 12px;
-    }
-    .video-box {
-      position: relative;
-      width: 100%;
-      padding-top: 56.25%;
-      overflow: hidden;
-      border-radius: 10px;
-      background: #000;
-    }
-    .video-box iframe {
-      position: absolute;
-      inset: 0;
-      width: 100%;
-      height: 100%;
-      border: 0;
-    }
-    .link {
-      display: inline-block;
-      margin-top: 10px;
-      color: #0066cc;
-      text-decoration: none;
-      font-size: 14px;
-    }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>第一届“新垌杯”乒乓球比赛喜报</title>
+<style>
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif;
+    background: #f4f7fb;
+    color: #1f2937;
+    line-height: 1.8;
+  }
+  .wrap {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 24px 16px 48px;
+  }
+  .hero {
+    background: linear-gradient(135deg, #b91c1c, #f97316);
+    color: #fff;
+    border-radius: 20px;
+    padding: 32px 24px;
+    text-align: center;
+    box-shadow: 0 12px 30px rgba(185, 28, 28, .22);
+  }
+  .hero h1 {
+    margin: 0 0 12px;
+    font-size: 26px;
+    line-height: 1.4;
+  }
+  .hero p { margin: 0; font-size: 16px; opacity: .95; }
+  .card {
+    background: #fff;
+    border-radius: 18px;
+    padding: 22px;
+    margin-top: 20px;
+    box-shadow: 0 6px 20px rgba(15, 23, 42, .08);
+  }
+  h2 {
+    font-size: 22px;
+    margin: 0 0 16px;
+    color: #991b1b;
+    border-left: 6px solid #f97316;
+    padding-left: 12px;
+  }
+  h3 {
+    font-size: 18px;
+    margin: 20px 0 8px;
+    color: #111827;
+  }
+  .names {
+    margin: 0;
+    padding-left: 22px;
+  }
+  .names li { margin: 4px 0; }
+  .video-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 16px;
+  }
+  .video-card {
+    border: 1px solid #e5e7eb;
+    border-radius: 16px;
+    overflow: hidden;
+    background: #fff;
+  }
+  .video-box {
+    position: relative;
+    width: 100%;
+    padding-top: 56.25%;
+    background: #111827;
+  }
+  .video-box iframe {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    border: 0;
+  }
+  .video-info { padding: 14px 16px; }
+  .video-info h4 { margin: 0 0 8px; font-size: 16px; }
+  .video-link {
+    display: inline-block;
+    color: #b91c1c;
+    text-decoration: none;
+    font-weight: 600;
+  }
+  .video-link:hover { text-decoration: underline; }
+  .tip {
+    font-size: 14px;
+    color: #6b7280;
+    margin-top: 12px;
+  }
+  .footer {
+    text-align: center;
+    color: #6b7280;
+    font-size: 14px;
+    margin-top: 28px;
+  }
+</style>
 </head>
 <body>
-  <div class="wrap">
-    <h1>乒乓球比赛视频</h1>
+<div class="wrap">
 
-    <div class="card">
-      <h2>四年级女生决赛</h2>
-      <div class="video-box">
-        <iframe
-          src="https://player.bilibili.com/player.html?bvid=BV1J7CHzpEZV&page=1&high_quality=1&danmaku=0"
-          scrolling="no"
-          border="0"
-          frameborder="no"
-          framespacing="0"
-          allowfullscreen="true">
-        </iframe>
-      </div>
-      <a class="link" href="https://www.bilibili.com/video/BV1J7CHzpEZV/" target="_blank">在 B 站打开原视频</a>
-    </div>
+  <section class="hero">
+    <h1>第一届“新垌杯”小学文化体艺节<br>乒乓球比赛三、四年级组喜报</h1>
+    <p>快乐乒乓，灵动少年！</p>
+  </section>
 
-    <div class="card">
-      <h2>四年级男生邓林帅 vs 袁帅</h2>
-      <div class="video-box">
-        <iframe
-          src="https://player.bilibili.com/player.html?bvid=BV1fzCnzEEvg&page=1&high_quality=1&danmaku=0"
-          scrolling="no"
-          border="0"
-          frameborder="no"
-          framespacing="0"
-          allowfullscreen="true">
-        </iframe>
+  <section class="card">
+    <h2>赛事回顾</h2>
+    <p>快乐乒乓，灵动少年！第一届“新垌杯”乒乓球比赛三、四年级组赛事已圆满落幕。小运动员们奋勇拼搏、挥拍竞技，充分展现了少年学子顽强进取、公平竞争的体育风采🏓</p>
+  </section>
+
+  <section class="card">
+    <h2>获奖名单</h2>
+
+    <h3>三年级男子单打</h3>
+    <ul class="names">
+      <li>🥇 第 1 名：袁帅</li>
+      <li>🥈 第 2 名：邓林帅</li>
+      <li>🥉 第 3 名：陈梓浩</li>
+      <li>🏅 第 4 名：莫俊宇</li>
+      <li>5—8 名：梁浩宇、蓝俊贤、盘梓恒、黄俊烨</li>
+    </ul>
+
+    <h3>三年级女子单打</h3>
+    <ul class="names">
+      <li>🥇 第 1 名：黄春媚</li>
+      <li>🥈 第 2 名：黄雨丹</li>
+      <li>🥉 第 3 名：盘思琪</li>
+      <li>🏅 第 4 名：崔思瑶</li>
+      <li>5—8 名：邓思婷、何思晴、苏晓桐、张雅琪</li>
+    </ul>
+
+    <h3>四年级男子单打</h3>
+    <ul class="names">
+      <li>🥇 第 1 名：华唯渝</li>
+      <li>🥈 第 2 名：张智律</li>
+      <li>🥉 第 3 名：钟宇轩</li>
+      <li>🏅 第 4 名：崔俊豪</li>
+      <li>5—8 名：邓俊彬、黄浩铭、蓝子扬、盘家杰</li>
+    </ul>
+
+    <h3>四年级女子单打</h3>
+    <ul class="names">
+      <li>🥇 第 1 名：廖桐语</li>
+      <li>🥈 第 2 名：李泳璇</li>
+      <li>🥉 第 3 名：萧雅菲</li>
+      <li>🏅 第 4 名：邓雅文</li>
+      <li>5—8 名：何雨桐、黄思淇、梁楚晴、钟雨桐</li>
+    </ul>
+
+    <p>热烈祝贺以上所有获奖同学！赛场之上，每一次挥拍都是历练，每一场比拼都是成长。感谢全体参赛运动员全力以赴，感谢裁判员、带队老师们的辛勤付出。愿同学们继续热爱体育运动，强健体魄，砥砺意志，绽放少年光彩！</p>
+  </section>
+
+  <section class="card">
+    <h2>比赛视频</h2>
+    <div class="video-grid">
+
+      <div class="video-card">
+        <div class="video-box">
+          <iframe src="https://player.bilibili.com/player.html?bvid=BV1J7CHzpEZV&page=1&high_quality=1&danmaku=0" allowfullscreen="true" scrolling="no" border="0" frameborder="no" framespacing="0"></iframe>
+        </div>
+        <div class="video-info">
+          <h4>四年级女生决赛</h4>
+          <a class="video-link" href="https://www.bilibili.com/video/BV1J7CHzpEZV/" target="_blank" rel="noopener">在 B 站打开观看</a>
+        </div>
       </div>
-      <a class="link" href="https://www.bilibili.com/video/BV1fzCnzEEvg/" target="_blank">在 B 站打开原视频</a>
+
+      <div class="video-card">
+        <div class="video-box">
+          <iframe src="https://player.bilibili.com/player.html?bvid=BV1fzCnzEEvg&page=1&high_quality=1&danmaku=0" allowfullscreen="true" scrolling="no" border="0" frameborder="no" framespacing="0"></iframe>
+        </div>
+        <div class="video-info">
+          <h4>四年级男生邓林帅 vs 袁帅</h4>
+          <a class="video-link" href="https://www.bilibili.com/video/BV1fzCnzEEvg/" target="_blank" rel="noopener">在 B 站打开观看</a>
+        </div>
+      </div>
+
     </div>
-  </div>
+    <p class="tip">提示：如果播放器无法显示，可点击“在 B 站打开观看”。后续新视频按同样格式添加卡片即可。</p>
+  </section>
+
+  <div class="footer">第一届“新垌杯”小学文化体艺节乒乓球比赛 · 三、四年级组</div>
+</div>
 </body>
 </html>
